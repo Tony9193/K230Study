@@ -213,3 +213,7 @@
 ---
 
 > 本项目和文档持续完善中，欢迎初学者提问和反馈！
+
+## 许可证
+
+本项目原创代码与文档采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（`LicenseRef-MITNC-1.0`）。仓库中的第三方示例、官方资料及随附字体等资源（例如 `SCARD/res/font/LICENSE.txt`）保留各自原有版权与许可证。
